@@ -1,0 +1,13 @@
+===== LOG ANALİZ RAPORU =====
+
+Toplam hatalı giriş: 6
+
+IP Bazlı Hata Sayıları:
+192.168.1.10 -> 4
+192.168.1.15 -> 2
+
+En şüpheli IP: 192.168.1.10
+Hata sayısı: 4
+
+Şüpheli IP'ler:
+192.168.1.10

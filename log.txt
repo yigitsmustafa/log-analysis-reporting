@@ -1,0 +1,9 @@
+INFO: User login from 192.168.1.1
+ERROR: Failed login from 192.168.1.10
+ERROR: Failed login from 192.168.1.10
+ERROR: Failed login from 192.168.1.10
+INFO: File accessed by 192.168.1.2
+ERROR: Failed login from 192.168.1.15
+ERROR: Failed login from 192.168.1.15
+WARNING: Disk space low
+ERROR: Failed login from 192.168.1.10
